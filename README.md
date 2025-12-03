@@ -1,0 +1,2 @@
+# shodanq
+Shodan Vulnerable Queries
